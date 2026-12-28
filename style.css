@@ -29,3 +29,56 @@
 .video-art .play{position:absolute;display:grid;place-items:center;width:54px;height:54px;border-radius:50%;background:#000b;color:white;box-shadow:0 2px 12px #0005;font-size:22px;padding-left:3px}
 .video-art .preview-caption{padding-bottom:92px}
 @media(max-width:700px){.hero{grid-template-columns:1fr;padding:32px 0 28px}.hero h1{font-size:clamp(45px,11vw,70px)}.hero-side{gap:14px}.project-body{padding:19px}.work-section{padding-top:26px}}
+
+/* Corrected preview layering. Labels must never show through an image. */
+.preview-caption{
+  display:none;
+  z-index:0;
+}
+.preview:has(> img.failed) .preview-caption{
+  display:grid;
+}
+.preview > img{
+  z-index:1;
+}
+.preview .products,
+.preview .play{
+  position:relative;
+  z-index:2;
+}
+.video-art .play{
+  position:absolute;
+}
+.arban-art .preview-caption{
+  display:none;
+}
+.aml-art .preview-caption{
+  color:#243729;
+}
+/* Remove generic campaign icons and repeated video covers.
+   All original campaign and video links remain visible. */
+#email .project .preview,
+#video .project .preview{
+  display:none;
+}
+#email .project .project-body,
+#video .project .project-body{
+  padding:22px 24px;
+}
+#email .project h3,
+#video .project h3{
+  font-family:system-ui,Arial,sans-serif;
+  font-size:clamp(22px,2.4vw,30px);
+  font-weight:650;
+  letter-spacing:-.035em;
+}
+#email .project .deliverable,
+#video .project .deliverable{
+  border:none;
+  padding-top:0;
+  margin-bottom:15px;
+}
+#email .project,
+#video .project{
+  min-height:0;
+}
