@@ -1,5 +1,0 @@
-KEEP THE CURRENT DARK PORTFOLIO — CHANGE ONLY EIGHT PREVIEWS
-
-Extract everything and double-click START.cmd. This uses the Edge or Chrome already installed on your PC to capture the eight original public website and email campaign links, in a temporary browser profile. It does not publish or upload files. After the capture it embeds the PNGs in UPLOAD/index.html, then opens the preview. Check that the actual pages are visible. If a capture shows a cookie banner or error, replace that PNG with a clean screenshot of the correct project, then run START.cmd again to rebuild the HTML. If embedding fails, upload the PNGs alongside index.html.
-
-Upload only UPLOAD/index.html to the existing GitHub repository after successful embedding and review; existing cv.pdf stays unchanged. If you already have the eight PNGs from the previous package, copy them into UPLOAD before running START.cmd; the script will reuse them. Do not upload START.cmd or the template. The videos and dark theme were intentionally left unchanged. Only publish client materials you are authorized to display.
